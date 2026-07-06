@@ -1,0 +1,15 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1783367673
+::res://assets/::1783366197
+::res://scenes/::1783366549
+Main.tscn::PackedScene::-1::1783366549::0::1::::<><><>0<>0<><>::res://scripts/Main.gd<>res://scripts/WoodBlock.gd<>res://scripts/ShapeTarget.gd<>res://scripts/CarvingTool.gd<>res://scripts/ScreenShake.gd
+::res://scripts/::1783366928
+CarvingTool.gd::GDScript::4000138392600024496::1783366279::0::1::::CarvingTool<>Node2D<><>0<>0<><>::
+Main.gd::GDScript::6719851681357263286::1783366928::0::1::::<>Node2D<><>0<>0<><>::
+ScreenShake.gd::GDScript::2808966247211684672::1783366224::0::1::::ScreenShake<>Camera2D<><>0<>0<><>::
+ShapeTarget.gd::GDScript::8798843749981303978::1783366235::0::1::::ShapeTarget<>Node2D<><>0<>0<><>::
+WoodBlock.gd::GDScript::254866803791882307::1783366261::0::1::::WoodBlock<>Node2D<><>0<>0<><>::
+::res://scripts/autoload/::1783367030
+CardDatabase.gd::GDScript::9139689755234613811::1783366354::0::1::::<>Node<><>0<>0<><>::
+CarvingShapes.gd::GDScript::1272851850413164209::1783366217::0::1::::<>Node<><>0<>0<><>::
+GameManager.gd::GDScript::7295944465068643427::1783367030::0::1::::<>Node<><>0<>0<><>::
